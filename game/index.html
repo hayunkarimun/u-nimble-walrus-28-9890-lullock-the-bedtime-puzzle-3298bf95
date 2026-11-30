@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — Sleepy Puzzle</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" aria-label="Lullock: a slow moon puzzle. Turn each moon ring until tonight's phases line up, and the night dims as you settle them."></canvas>
+  <div id="hud" class="overlay">
+    <h1 id="title">Lullock</h1>
+    <p id="subtitle">a bedtime puzzle that dims you to sleep</p>
+    <p id="hint">Turn each moon ring slowly until tonight&rsquo;s phase rests under the star.<br>No score. No timer. Nothing to lose.</p>
+    <p id="phaseLine" class="phase-line"></p>
+    <p id="nightLine" class="night-line"></p>
+    <div id="buttons">
+      <button id="beginBtn" type="button">Begin the night</button>
+      <button id="againBtn" type="button" hidden>Begin again</button>
+    </div>
+    <p id="breathLine" class="breath-line" hidden></p>
+    <p id="goodnight" class="goodnight" hidden>Good night. Sleep well.</p>
+  </div>
+  <button id="soundBtn" type="button" aria-label="Toggle sound">sound: on</button>
+  <p id="status" role="status" aria-live="polite"></p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
